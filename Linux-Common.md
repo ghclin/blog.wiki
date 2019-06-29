@@ -1,16 +1,19 @@
 ### 启动另一个程序
-start upload.bat
+`start upload.bat`
 不会等upload.bat执行完再执行下一条, 如此可实现同时执行多条命令.
-call upload.bat
+
+`call upload.bat`
 call 命令 是要等调用的程序结束以后才运行下面的命令.
 
 ### "FOR" example
+```
 FOR /F "eol=# tokens=1,2,3,4,5,6,7,8 delims=," %%i IN ('findstr "%1.*%2.*%3" pathConfig.ini') DO (^
     start upload.bat %%j %%n "%%o" "%%p"
 )
+```
 
 ### CD
-CD /D %~dp0
+`cd /D %~dp0`
 
 ### 特殊符号
 &：第一条命令 & 第二条命令 [& 第三条命令...]
