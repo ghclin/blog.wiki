@@ -1,0 +1,1 @@
+[Test](https://github.com/ghclin/blog/wiki/Linux-Common)
