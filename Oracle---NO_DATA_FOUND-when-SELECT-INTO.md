@@ -1,0 +1,7 @@
+```SQL
+BEGIN
+SELECT INTO...
+EXCEPTION WHEN NO_DATA_FOUND
+    NULL; -- Do Nothing
+END;
+```
